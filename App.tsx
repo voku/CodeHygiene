@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { BLOG_CONTENT } from './data';
 import { MergeSection } from './components/MergeSection';
 import { ConflictStatus, MergeState } from './types';
-import { GitMerge, GitCommit, Play, RotateCcw, CheckCircle2, BookOpen, Github } from 'lucide-react';
+import { GitMerge, GitCommit, Play, RotateCcw, CheckCircle2, BookOpen } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 import { ConclusionModal } from './components/ConclusionModal';
 
 const App: React.FC = () => {
